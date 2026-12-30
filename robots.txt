@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://khizer-shah88.github.io/sitemap.xml
